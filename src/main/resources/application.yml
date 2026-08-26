@@ -1,0 +1,10 @@
+spring:
+    application:
+        name: Session12-Ex04
+    ai:
+        openai:
+            api-key: ${OPEN_ROUTER_API_KEY}
+            base-url: ${OPEN_ROUTER_BASE_URL}
+            chat:
+                model: ${OPEN_ROUTER_CHAT_MODEL}
+                temperature: 0.3
